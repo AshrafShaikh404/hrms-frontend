@@ -13,6 +13,8 @@ const departmentService = {
         const response = await api.put(`/departments/${id}`, data);
         return response.data;
     },
+
+    
     deleteDepartment: async (id) => {
         const response = await api.delete(`/departments/${id}`);
         return response.data;
