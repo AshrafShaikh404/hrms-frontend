@@ -1,0 +1,44 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+    darkMode: 'class',
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    theme: {
+        extend: {
+            colors: {
+                primary: {
+                    DEFAULT: 'var(--color-primary)',
+                    light: 'var(--color-primary-light)',
+                    dark: 'var(--color-primary-dark)',
+                    50: 'rgb(var(--color-primary-rgb) / 0.05)',
+                    100: 'rgb(var(--color-primary-rgb) / 0.1)',
+                    200: 'rgb(var(--color-primary-rgb) / 0.2)',
+                    300: 'rgb(var(--color-primary-rgb) / 0.3)',
+                    400: 'rgb(var(--color-primary-rgb) / 0.4)',
+                    500: 'rgb(var(--color-primary-rgb) / 0.5)',
+                    600: 'rgb(var(--color-primary-rgb))', // Default to full color
+                    700: 'var(--color-primary-dark)',
+                    800: 'rgb(var(--color-primary-dark-rgb) / 0.8)',
+                    900: 'rgb(var(--color-primary-dark-rgb) / 0.9)',
+                    950: 'rgb(var(--color-primary-dark-rgb) / 1)',
+                },
+                secondary: {
+                    50: 'rgb(var(--color-secondary-50) / <alpha-value>)',
+                    100: 'rgb(var(--color-secondary-100) / <alpha-value>)',
+                    200: 'rgb(var(--color-secondary-200) / <alpha-value>)',
+                    300: 'rgb(var(--color-secondary-300) / <alpha-value>)',
+                    400: 'rgb(var(--color-secondary-400) / <alpha-value>)',
+                    500: 'rgb(var(--color-secondary-500) / <alpha-value>)',
+                    600: 'rgb(var(--color-secondary-600) / <alpha-value>)',
+                    700: 'rgb(var(--color-secondary-700) / <alpha-value>)',
+                    800: 'rgb(var(--color-secondary-800) / <alpha-value>)',
+                    900: 'rgb(var(--color-secondary-900) / <alpha-value>)',
+                    950: 'rgb(var(--color-secondary-950) / <alpha-value>)',
+                }
+            }
+        },
+    },
+    plugins: [],
+}
